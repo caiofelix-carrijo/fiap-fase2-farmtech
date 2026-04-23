@@ -18,7 +18,7 @@
 
 ## 🥑 Contexto e motivação
 
-Este projeto implementa um sistema de irrigação inteligente baseado em ESP32 para um pomar de abacate. A escolha da cultura não foi aleatória: a fazenda da família do aluno, localizada em Uberlândia/MG, produz abacate das variedades **Fortuna, Margarida, Breda, Quintal e Geada**.
+Este projeto implementa um sistema de irrigação inteligente baseado em ESP32 para um pomar de abacate. A escolha da cultura não foi aleatória: a roça do meu pai, localizada em Uberlândia/MG, produz abacate das variedades **Fortuna, Margarida, Breda, Quintal e Geada**.
 
 O abacateiro é uma cultura particularmente sensível à irrigação, exigindo controle cuidadoso de umidade, pH e nutrição. Erros nesses parâmetros podem causar apodrecimento radicular e perda total da árvore em poucas semanas.
 
